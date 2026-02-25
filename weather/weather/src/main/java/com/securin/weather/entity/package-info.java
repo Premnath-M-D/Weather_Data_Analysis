@@ -1,0 +1,1 @@
+package com.securin.weather.entity;
